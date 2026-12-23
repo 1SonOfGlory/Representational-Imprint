@@ -1,5 +1,11 @@
 # The Representational Imprint
 
+## Current research direction
+
+[When does a correction survive a change in who is asking?](START.md) · [Literature](literature/README.md) · [Code plan](code/README.md)
+
+## Earlier pilot materials
+
 Code for an exploratory study of occupation-conditioned pronoun associations before and after a model correction. The baseline scores next-token log-probability differences. The pilot separates overall pronoun preference from the occupation-specific pattern and examines what persists after correction.
 
 ## Contents
